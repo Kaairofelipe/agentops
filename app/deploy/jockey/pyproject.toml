@@ -32,7 +32,7 @@ dependencies = [
     "redis>=5.0.0",
     "fastapi>=0.100.0",
     "uvicorn>=0.23.0",
-    "gitpython>=3.1.0",
+    "gitpython>=3.1.58",
     "boto3>=1.39.4",
 ]
 
@@ -42,7 +42,7 @@ dev = [
     "pytest-cov>=4.0.0",
     "pytest-mock>=3.10.0",
     "docker>=6.0.0",
-    "black>=23.0.0",
+    "black>=26.5.1",
     "ruff>=0.1.0",
     "httpx>=0.24.0",
 ]

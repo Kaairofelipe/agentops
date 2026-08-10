@@ -16,7 +16,7 @@ dev = [
     "pytest>=7.4.0",
     "pytest-cov>=4.1.0",
     "docker>=7.0.0",
-    "PyJWT>=2.0.0",
+    "PyJWT>=2.13.0",
 ]
 
 [tool.setuptools]
